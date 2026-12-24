@@ -1,0 +1,1 @@
+export const Colors = { primary: '#D8B26A', surface: '#0F0F12', background: '#09090B', text: '#F4F1E8', border: '#232329' };
